@@ -47,11 +47,6 @@ export default class Transition extends Component {
 
     application.createPage(application.nextPage.template)
 
-    window.posthog?.capture('page_navigated', {
-      template: application.nextPage.template,
-      $current_url: window.location.href,
-    })
-
     if (!prefersReducedMotion) {
       await animate(
         application.currentPage!.element,

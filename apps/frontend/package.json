@@ -15,7 +15,6 @@
     "types": "CLOUDFLARE_LOAD_DEV_VARS_FROM_DOT_ENV=false wrangler types --include-runtime false"
   },
   "dependencies": {
-    "@posthog/types": "^1.407.1",
     "elysia": "^1.4.30",
     "preact": "^10.29.8",
     "preact-render-to-string": "^6.7.0"

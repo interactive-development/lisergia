@@ -27,15 +27,8 @@ async function getETag(body: string) {
   return `"${hash}"`
 }
 
-function getPostHog() {
-  const key = process.env.POSTHOG_PROJECT_TOKEN
-  const host = process.env.POSTHOG_HOST
-
-  return key && host ? { host, key } : undefined
-}
-
 function render(view: View) {
-  const html = renderToString(createElement(Page, { posthog: getPostHog(), view }))
+  const html = renderToString(createElement(Page, { view }))
   const body = `<!DOCTYPE html>${isDev ? html : injectModulePreloads(html)}`
 
   return {

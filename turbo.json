@@ -6,8 +6,6 @@
       "dependsOn": ["^build"],
       "env": [
         "ASSET_VERSION",
-        "POSTHOG_HOST",
-        "POSTHOG_KEY",
         "SANITY_API",
         "SANITY_DATABASE",
         "SANITY_PROJECT",
@@ -38,8 +36,6 @@
         "KLAVIYO_COMPANY_ID",
         "KLAVIYO_LIST_ID",
         "PORT",
-        "POSTHOG_HOST",
-        "POSTHOG_KEY",
         "SANITY_API",
         "SANITY_API_READ_TOKEN",
         "SANITY_DATABASE",

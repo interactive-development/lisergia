@@ -4,14 +4,10 @@ import PageHead from '../shared/PageHead'
 import Scripts from '../shared/Scripts'
 
 interface PageProps {
-  posthog?: {
-    host: string
-    key: string
-  }
   view: View
 }
 
-export default function Page({ posthog, view }: PageProps) {
+export default function Page({ view }: PageProps) {
   const index = views.indexOf(view)
   const number = index === -1 ? '404' : String(index + 1).padStart(2, '0')
 
@@ -56,7 +52,7 @@ export default function Page({ posthog, view }: PageProps) {
           </div>
         </div>
 
-        <Scripts posthog={posthog} />
+        <Scripts />
       </body>
     </html>
   )
