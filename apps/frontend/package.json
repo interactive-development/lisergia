@@ -9,8 +9,9 @@
     "dev:worker": "wrangler dev --live-reload --env-file ../../.env",
     "build": "bun run build:client",
     "build:client": "lisergia build",
+    "build:studio": "SANITY_STUDIO_BASEPATH=/studio SANITY_STUDIO_PREVIEW_URL=https://lisergia.dev bun run --cwd ../backend build ../frontend/build/studio -y",
     "check-types": "tsc --noEmit",
-    "deploy": "bun run build && wrangler deploy --keep-vars",
+    "deploy": "bun run build && bun run build:studio && wrangler deploy --keep-vars",
     "lint": "biome check .",
     "types": "CLOUDFLARE_LOAD_DEV_VARS_FROM_DOT_ENV=false wrangler types --include-runtime false"
   },
