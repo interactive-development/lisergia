@@ -38,7 +38,7 @@ The Back End uses [Sanity](https://www.sanity.io/) as the Content Management Sys
 
 ## Deployment
 
-Run `bun run deploy:web` from the repository root to build and deploy the Elysia Worker and its static assets with Wrangler. Run `bun run deploy:studio` to deploy Sanity Studio.
+Run `bun run deploy:web` from the repository root to build and deploy the Elysia Worker, its static assets and Sanity Studio (at `/studio`) with Wrangler. Run `bun run deploy:studio` to deploy the Studio to its own Worker instead.
 
 ## Apps
 
